@@ -11,7 +11,7 @@
 ***
 **Framework:** MVC/HTML5
 
-**Technologies:** javascript, angular, etc...
+**Technologies:** javascript, angular, tacos...
 
 
 
